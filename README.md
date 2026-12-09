@@ -50,7 +50,7 @@ The canonical form has no trailing slash. `/privacy/` and `/privacy/index.html` 
 - `GET` and `HEAD` only, checked before the www redirect, so a POST to www is refused rather than turned into a GET.
 - `/healthz` answers `200 ok`; the image's `HEALTHCHECK` uses it.
 
-The image is `nginxinc/nginx-unprivileged` (nginx 1.30.5 on alpine, pinned by digest). It runs as uid 101 and listens
+The image is the official `nginx` (1.30.8 on alpine, pinned by digest), run as its `nginx` user (uid 101). It listens
 on 8080, so it needs no root and no capabilities, and works with a read-only root filesystem and a `/tmp` tmpfs.
 
 ## Tests
