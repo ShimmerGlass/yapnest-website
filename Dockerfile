@@ -2,7 +2,7 @@
 # capabilities, and the site is static so nothing else is asked of it. The proxy in front publishes it.
 # nginxinc/nginx-unprivileged stopped publishing at 1.30.6, without 1.30.7's and 1.30.8's security fixes.
 # 1.30.8-alpine, pinned by digest like the other images.
-FROM nginx:1.30.8-alpine@sha256:8eb04fe3b385090e9aa02961f77398ad09b6bf33ab07f6669a5bb7acce22c0d3 AS base
+FROM nginx:1.30.9-alpine@sha256:f4d899d80aace5e118306956588eb256be0a1bcac97058d98e4788cd1c9082d5 AS base
 
 
 # The checks run as part of the build, so a failing check fails the image, and CI needs nothing but Docker. The
